@@ -11,7 +11,7 @@ stylus-verifier-logic = { path = "stylus-verifier-logic" }
 stylus-verifier-proto = { path = "stylus-verifier-proto" }
 stylus-verifier-server = { path = "stylus-verifier-server" }
 
-alloy-json-abi = { version = "0.8.3" }
+alloy-json-abi = { version = "0.8.25" }
 actix-prost = { git = "https://github.com/blockscout/actix-prost", rev = "4cbba2a" }
 actix-prost-build = { git = "https://github.com/blockscout/actix-prost", rev = "4cbba2a" }
 actix-prost-macros = { git = "https://github.com/blockscout/actix-prost", rev = "4cbba2a" }
@@ -36,7 +36,7 @@ serde_with = { version = "3.9" }
 tar = { version = "0.4.42" }
 tempfile = { version = "3.12.0" }
 thiserror = { version = "1.0.63" }
-tokio = { version = "1.40.0" }
+tokio = { version = "1.47.1" }
 toml = { version = "0.8.19" }
 tonic = { version = "0.8" }
 tonic-build = { version = "0.8" }
